@@ -1,0 +1,26 @@
+# C++ build
+cpp_engine/build/
+*.exe
+*.obj
+*.pdb
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Generated assets
+assets/*.wav
+assets/*.png
+assets/*.mp4
+
+# Workspace temp
+workspace/
+temp_*.mp4
+final_render.mp4
+
+# VS Code
+.vscode/
+
+# OS
+Thumbs.db
+.DS_Store

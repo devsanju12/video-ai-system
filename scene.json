@@ -1,0 +1,53 @@
+{
+  "project_name": "The Story of AI",
+  "output_path": "workspace/output/final_video.mp4",
+  "temp_video_path": "workspace/output/temp_video.mp4",
+  "video_settings": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "codec": "avc1"
+  },
+  "scenes": [
+    {
+      "scene_id": 1,
+      "duration_seconds": 5.0,
+      "image_path": "workspace/assets/image1.png",
+      "audio_path": "workspace/output/scene_1_audio.mp3",
+      "effects": {
+        "ken_burns": {
+          "zoom_start": 1.1,
+          "zoom_end": 1.3,
+          "pan_start_x": 0.5,
+          "pan_start_y": 0.5,
+          "pan_end_x": 0.4,
+          "pan_end_y": 0.4
+        }
+      },
+      "transition": {
+        "type": "crossfade",
+        "duration_seconds": 1.0
+      }
+    },
+    {
+      "scene_id": 2,
+      "duration_seconds": 6.0,
+      "image_path": "workspace/assets/image2.png",
+      "audio_path": "workspace/output/scene_2_audio.mp3",
+      "effects": {
+        "ken_burns": {
+          "zoom_start": 1.0,
+          "zoom_end": 1.2,
+          "pan_start_x": 0.5,
+          "pan_start_y": 0.5,
+          "pan_end_x": 0.6,
+          "pan_end_y": 0.5
+        }
+      },
+      "transition": {
+        "type": "none",
+        "duration_seconds": 0.0
+      }
+    }
+  ]
+}
